@@ -19,29 +19,31 @@ const Login = () => {
     }
   };
   return (
-    <div>
-      <div className="container">
-        <div className="form">
-          <form onSubmit={handleSubmit}>
-            <input
-              type="text"
-              placeholder="Enter your Email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-            />
-            <input
-              type="password"
-              placeholder="Enter your Password"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-            />
-            <button type="submit">Login</button>
-            <span><Link href="/">Create a new account</Link></span>
-          </form>
-        </div>
-      </div>
+    <div className="login-container">
+    <div className="login-card">
+      <form onSubmit={handleSubmit}>
+        <input
+          type="text"
+          placeholder="Enter your Email"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+        />
+
+        <input
+          type="password"
+          placeholder="Enter your Password"
+          value={password}
+          onChange={(e) => setPassword(e.target.value)}
+        />
+
+        <button type="submit">Login</button>
+
+        <span>
+          <Link href="/">Create a new account</Link>
+        </span>
+      </form>
     </div>
-  );
+  </div>  );
 };
 
 export default Login;
